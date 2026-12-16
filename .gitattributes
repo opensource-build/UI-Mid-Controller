@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+# Force-detect container & compose definitions
+Dockerfile linguist-detectable=true
+docker-compose.yml linguist-detectable=true
+*.yml linguist-detectable=true
+*.yaml linguist-detectable=true
+
+# Keep static demo assets treated cleanly
+assets/* binary
